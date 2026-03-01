@@ -1,0 +1,597 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.flex{
+    display: flex;
+}
+
+.column{
+    flex-direction: column;
+}
+
+.flower{
+    height: 100px;
+    width: 100px;
+    background-image: url("./assets/icons/flowericon.png");
+    background-size: cover;
+}
+
+.flower > img{
+    height: "100px";
+}
+
+nav{
+    height: 10vh;
+    position: relative;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-weight: 500;
+}
+
+.locationNav span{
+    font-weight: 300;
+}
+
+.gradient{
+    height: 95vh;
+    width: 100%;
+   background: #FFFFFF;
+    background: url("./assets/imgs/noise.svg"), linear-gradient(185deg, rgba(255, 255, 255, 1) 0%, rgba(54, 65, 253, 1) 16%, rgba(0, 0, 0, 1) 95%);
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    backdrop-filter: blur(30px);    
+}
+
+.connect{
+    text-decoration: underline ;
+
+}
+
+.logo{
+    font-size: 30px;
+}
+
+main{
+    height: 100%;
+    position: relative;
+}
+
+
+.hero{
+    margin-top: 100px;
+    height: 90vh;
+    width: 100%;
+    color: white;
+    gap: 20px;
+    justify-content: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.heroTopTxt{
+    font-size: 16px;
+}
+
+.heroHead{
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.heroBtnCont{
+    width: 100%;
+    font-size: 20px;
+    justify-content: space-between;
+    transform: translateY(30px);
+}
+
+.heroBtn{
+    background-color: #DCF248;
+    color: black;
+    padding: 16px 25px;
+    justify-content: center;
+    font-weight: 500;
+    align-items: center;
+    gap: 10px;
+    border-radius: 999px;
+}
+
+.icon{
+    justify-content: center;
+    align-items: center;
+}
+
+.heroBigLogo{
+    font-size: 300px;
+}
+
+.section2{
+    padding: 50px 50px;
+    width: 100%;
+    justify-content: center;
+    
+}
+
+.sec2Para{
+    justify-content: center;
+    font-size: 80px;
+    color: rgb(36, 36, 36);
+    line-height: 85px;
+    font-weight: 600;
+    position: relative;
+}
+
+.section2Icon{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding: 20px;
+    background-color: #DCF248;
+    border-radius: 999px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2Para > p > span{
+    color: gray;
+}
+
+.section2CardCont{
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px;
+    gap: 50px;
+    
+}
+
+.sec2CardCont3{
+    border: 1px solid rgba(128, 128, 128, 0.486);
+    background-color: rgba(236, 236, 236, 0.452);
+}
+
+
+.sec2box3top{
+    height: 70%;
+    width: 100%;
+    padding: 30px;
+    gap: 30px;
+}
+
+.sec2box3bottom{
+    height: 30%;
+    width: 100%;
+    padding: 30px;
+    border-top: 1px solid gray;
+}
+
+
+.growth{
+    font-size: 20px;
+}
+
+.sex2box3topHead > h1{
+    font-size: 150px;
+    font-weight: 700;
+    background: #FFFFFF;
+    background: linear-gradient(185deg, rgba(255, 255, 255, 1) 0%, rgba(54, 65, 253, 1) 16%, rgba(0, 0, 0, 1) 95%);
+    background-clip: text;
+    color: transparent;
+}
+
+.sec2box3bottomTxt{
+    font-size: 24px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    display: flex;
+    
+}
+
+.sec2CardBoxes{
+    /* border: 1px solid black; */
+    height: 550px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+.secbox1{
+    position: relative;
+}
+
+.gradsec2{
+    height: 100%;
+    width: 100%;
+    background: #FFFFFF;
+    background: url("./assets/imgs/noise.svg"), linear-gradient(185deg, rgba(255, 255, 255, 1) 0%, rgba(54, 65, 253, 1) 16%, rgba(0, 0, 0, 1) 95%);
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    backdrop-filter: blur(30px);    
+}
+
+.innersec2Box1{
+    height: 100%;
+    color: white;
+    width: 100%;
+    padding: 30px;
+    justify-content: space-between;
+    
+}
+
+.innersec2Box1bottom{
+    gap: 20px;
+}
+
+.sec2box1TxtHead{
+    font-size: 24px;
+    font-weight: 500;
+
+}
+
+.sec2box1Para{
+    line-height: 50px;
+    font-size: 45px;
+}
+
+.sec2CardBox2{
+    background-image: url("https://empirics.org/storage/2025/07/planet-volumes-kWmcMlZk_CE-unsplash-scaled.jpg");
+    background-size: cover;
+    padding: 30px;
+    justify-content: end;
+
+}
+
+.sec2Box2Btn{
+    padding: 5px 10px;
+    border-radius: 9999px;
+    border: 1px solid rgb(99, 99, 99);
+    color: white;
+    width: fit-content;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.sec2box3bottomAbsolute{
+    height: 60px;
+    width: 60px;
+    border-radius: 60px;
+    background-color: #DCF248;
+    border: 3px solid #F6F6F6;
+    
+}
+
+.s2-B1{
+    transform: translate(15px);
+}
+
+.s2-B2{
+    z-index: 1;
+}
+
+.s2-B3{
+    transform: translateX(-15px);
+    z-index: 2;
+}
+
+
+.sec2box3bottomRelative{
+   justify-content: center;
+   align-items: center;
+    position: relative;
+}
+
+.sec2box3bottom{
+    justify-content: space-between;
+}
+
+
+@media (max-width:480px) {
+    .flex{
+    display: flex;
+}
+
+.column{
+    flex-direction: column;
+}
+
+nav{
+    height: 10vh;
+    position: relative;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-weight: 400;
+    font-size: 10px;
+}
+
+.locationNav{
+    display: none;
+}
+
+.locationNav span{
+    font-weight: 200;
+}
+
+.gradient{
+    height: 60vh;
+    width: 100%;
+   
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    backdrop-filter: blur(30px);
+}
+
+.connect{
+    text-decoration: underline ;
+
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+main{
+    height: 100%;
+    position: relative;
+}
+
+
+.hero{
+    height: 60vh;
+    width: 100%;
+    color: white;
+    gap: 10px;
+    justify-content: center;
+   padding-right: 20px;
+   padding-left: 20px;
+}
+
+.heroTopTxt{
+    font-size: 12px;
+}
+
+.heroHead{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.heroBtnCont{
+    width: 100%;
+    font-size: 16px;
+    justify-content: space-between;
+    transform: translateY(30px);
+}
+
+.heroBtn{
+    background-color: #DCF248;
+    color: black;
+    font-size: 16px;
+    padding: 8px 10px;
+    justify-content: center;
+    font-weight: 500;
+    align-items: center;
+    gap: 20px;
+    border-radius: 999px;
+}
+
+.icon{
+    justify-content: center;
+    align-items: center;
+}
+
+.heroBigLogo{
+    margin-top: 30px;
+    font-size: 95px;
+}
+
+.section2{
+    padding: 50px 20px;
+    width: 100%;
+    justify-content: center;
+    
+}
+
+.sec2Para{
+    justify-content: center;
+    font-size: 20px;
+    color: rgb(36, 36, 36);
+    line-height: 25px;
+    font-weight: 600;
+    position: relative;
+}
+
+.section2Icon{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding: 10px;
+    background-color: #DCF248;
+    border-radius: 999px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec2Para > p > span{
+    color: gray;
+}
+
+.section2CardCont{
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0px;
+    gap: 20px;
+    
+}
+
+.sec2CardCont3{
+    border: 1px solid rgba(128, 128, 128, 0.486);
+    background-color: rgba(236, 236, 236, 0.452);
+}
+
+
+.sec2box3top{
+    height: 70%;
+    width: 100%;
+    padding: 30px;
+    gap: 30px;
+}
+
+.sec2box3bottom{
+    height: 30%;
+    width: 100%;
+    padding: 30px;
+    border-top: 1px solid gray;
+}
+
+
+.growth{
+    font-size: 20px;
+}
+
+.sex2box3topHead > h1{
+    font-size: 100px;
+    font-weight: 700;
+    background: #FFFFFF;
+    background: linear-gradient(185deg, rgba(255, 255, 255, 1) 0%, rgba(54, 65, 253, 1) 16%, rgba(0, 0, 0, 1) 95%);
+    background-clip: text;
+    color: transparent;
+}
+
+.sec2box3bottomTxt{
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    display: flex;
+    
+}
+
+.sec2CardBoxes{
+   
+    height: 439px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+.secbox1{
+    position: relative;
+}
+
+.gradsec2{
+    height: 100%;
+    width: 100%;
+    background: #FFFFFF;
+    background: url("./assets/imgs/noise.svg"), linear-gradient(185deg, rgba(255, 255, 255, 1) 0%, rgba(54, 65, 253, 1) 16%, rgba(0, 0, 0, 1) 95%);
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    backdrop-filter: blur(30px);    
+}
+
+.innersec2Box1{
+    height: 100%;
+    color: white;
+    width: 100%;
+    padding: 30px;
+    justify-content: space-between;
+    
+}
+
+.innersec2Box1bottom{
+    gap: 20px;
+}
+
+.sec2box1TxtHead{
+    font-size: 20px;
+    font-weight: 400;
+
+}
+
+.sec2box1Para{
+    line-height: 35px;
+    font-size: 30px;
+}
+
+.sec2CardBox2{
+    background-image: url("https://empirics.org/storage/2025/07/planet-volumes-kWmcMlZk_CE-unsplash-scaled.jpg");
+    background-size: cover;
+    padding: 30px;
+    justify-content: end;
+
+}
+
+.sec2Box2Btn{
+    padding: 5px 10px;
+    border-radius: 9999px;
+    border: 1px solid rgb(99, 99, 99);
+    color: white;
+    width: fit-content;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.sec2box3bottomAbsolute{
+    height: 60px;
+    width: 60px;
+    border-radius: 60px;
+    background-color: #DCF248;
+    border: 3px solid #F6F6F6;
+    
+}
+
+.s2-B1{
+    transform: translate(15px);
+}
+
+.s2-B2{
+    z-index: 1;
+}
+
+.s2-B3{
+    transform: translateX(-15px);
+    z-index: 2;
+}
+
+
+.sec2box3bottomRelative{
+   justify-content: center;
+   align-items: center;
+    position: relative;
+}
+
+.sec2box3bottom{
+    justify-content: space-between;
+}
+
+.flower{
+    height: 50px;
+    width: 50px;
+    background-image: url("./assets/icons/flowericon.png");
+    background-size: cover;
+}
+
+.flower > img{
+    height: "50px";
+}
+
+}
